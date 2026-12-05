@@ -35,6 +35,7 @@ func main() {
 	// fmt.Println(len(match(bigCode)))
 	now := time.Now()
 	fmt.Println(find(bigCode))
+	// time.Sleep(1 * time.Millisecond)
 	fmt.Println(time.Since(now))
 }
 
