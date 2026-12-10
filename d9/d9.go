@@ -194,7 +194,6 @@ func pt2(field [][]byte) {
 				numOn := 0
 				for _, check := range []status{links[i][j].u, links[i][j].r, links[i][j].l, links[i][j].d} {
 					if check == on {
-
 						onOrUnknown++
 						numOn++
 					}
